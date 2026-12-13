@@ -1,0 +1,31 @@
+{
+  "fontFamilies": {
+    "space-mono": {
+      "value": "Space Mono",
+      "type": "fontFamilies",
+      "description": "Download this font - https://fonts.google.com/specimen/Space+Mono"
+    }
+  },
+  "fontWeights": {
+    "space-mono-400-regular": {
+      "value": "Regular",
+      "type": "fontWeights",
+      "description": "weight : 400\nstyle : normal"
+    },
+    "space-mono-400-regular-italic": {
+      "value": "Italic",
+      "type": "fontWeights",
+      "description": "weight : 400\nstyle : italic"
+    },
+    "space-mono-700-bold": {
+      "value": "Bold",
+      "type": "fontWeights",
+      "description": "weight : 700\nstyle : normal"
+    },
+    "space-mono-700-bold-italic": {
+      "value": "Bold Italic",
+      "type": "fontWeights",
+      "description": "weight : 700\nstyle : italic"
+    }
+  }
+}
